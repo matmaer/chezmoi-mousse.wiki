@@ -1,1 +1,0 @@
-Animated gif will go here.
