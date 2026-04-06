@@ -1,4 +1,4 @@
 # Pages
 
 - [ScreenShots](screenshots)
-- [chezmoi apply](chezmoi_apply)
+- [chezmoi apply](chezmoi%20apply)
