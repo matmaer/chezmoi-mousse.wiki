@@ -1,1 +1,7 @@
-Wiki under construction. Please check back later for updates.
+# Screenshots
+
+- [Screenshots](screenshots)
+
+# Animated gifs
+
+- [chezmoi apply](chezmoi_apply)
