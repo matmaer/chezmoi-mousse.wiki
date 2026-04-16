@@ -4,7 +4,7 @@
 
 ## App log example
 
-![](screenshots/app_log_example.png)
+![](screenshots/cmd_log.png)
 
 ## Operate review example
 
