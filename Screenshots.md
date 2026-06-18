@@ -18,10 +18,6 @@
 
 ![](screenshots/debug_tab.png)
 
-## Chezmoi command not found
-
-![](screenshots/command_not_found.png)
-
 ## Textual themes
 
 ![](screenshots/theme_support.png)
